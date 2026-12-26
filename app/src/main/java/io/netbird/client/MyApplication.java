@@ -10,9 +10,9 @@ public class MyApplication extends Application {
     @Override
     public void onCreate() {
         super.onCreate();
-        // Set Theme at start
+        // Default to Shinobi Light (MODE_NIGHT_NO); user can switch to Obsidian Dark or System.
         SharedPreferences prefs = getSharedPreferences("settings", MODE_PRIVATE);
-        int themeMode = prefs.getInt("theme_mode", AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM);
+        int themeMode = prefs.getInt("theme_mode", AppCompatDelegate.MODE_NIGHT_NO);
         AppCompatDelegate.setDefaultNightMode(themeMode);
     }
 }

@@ -177,6 +177,9 @@ public class MainActivity extends AppCompatActivity implements ServiceAccessor, 
 
         binding = ActivityMainBinding.inflate(getLayoutInflater());
         setContentView(binding.getRoot());
+        if (savedInstanceState == null) {
+            playMusubiSplash();
+        }
         setSupportActionBar(binding.toolbar);
 
         applySystemBarIconContrast();
@@ -1176,5 +1179,42 @@ public class MainActivity extends AppCompatActivity implements ServiceAccessor, 
         // attempt would fail with "already in progress" — so defer it to the
         // next bind instead.
         pendingExtendCancel = true;
+    }
+
+    /**
+     * Unified Obsidian-Crimson Musubi preloader overlay (mirrors WebUI, Desktop & iOS).
+     * Animates the crimson-to-cyan progress rail with ease-out deceleration and dismisses
+     * immediately when OS animators / Reduce Motion are disabled.
+     */
+    private void playMusubiSplash() {
+        final View overlay = binding.musubiSplashOverlay;
+        final View railFill = binding.musubiSplashRailFill;
+        if (overlay == null || railFill == null) {
+            return;
+        }
+        if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O
+                && !android.animation.ValueAnimator.areAnimatorsEnabled()) {
+            overlay.setVisibility(View.GONE);
+            return;
+        }
+        overlay.setVisibility(View.VISIBLE);
+        overlay.setAlpha(1f);
+        overlay.setScaleX(1f);
+        overlay.setScaleY(1f);
+        railFill.setPivotX(0f);
+        railFill.setScaleX(0.18f);
+        railFill.animate()
+                .scaleX(1f)
+                .setDuration(420L)
+                .setInterpolator(new android.view.animation.DecelerateInterpolator(2f))
+                .withEndAction(() -> overlay.animate()
+                        .alpha(0f)
+                        .scaleX(1.02f)
+                        .scaleY(1.02f)
+                        .setDuration(380L)
+                        .setInterpolator(new android.view.animation.DecelerateInterpolator(2f))
+                        .withEndAction(() -> overlay.setVisibility(View.GONE))
+                        .start())
+                .start();
     }
 }

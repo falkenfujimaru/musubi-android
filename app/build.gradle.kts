@@ -38,7 +38,9 @@ android {
     compileSdk = rootProject.extra["compileSdkVersion"] as Int
 
     defaultConfig {
-        applicationId = getPropertyOrEnv("NETBIRD_APPLICATION_ID")?.takeIf { it.isNotBlank() } ?: "io.netbird.client"
+        applicationId = getPropertyOrEnv("MUSUBI_APPLICATION_ID")?.takeIf { it.isNotBlank() }
+            ?: getPropertyOrEnv("NETBIRD_APPLICATION_ID")?.takeIf { it.isNotBlank() }
+            ?: "futago.musubi"
         minSdk = rootProject.extra["minSdkVersion"] as Int
         targetSdk = rootProject.extra["targetSdkVersion"] as Int
         versionCode = rootProject.extra["appVersionCode"] as Int

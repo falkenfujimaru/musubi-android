@@ -33,7 +33,7 @@ public class ThemePickerSheet extends AdaptiveSheetDialogFragment {
         super.onViewCreated(view, savedInstanceState);
 
         SharedPreferences prefs = requireContext().getSharedPreferences("settings", 0);
-        int currentMode = prefs.getInt("theme_mode", AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM);
+        int currentMode = prefs.getInt("theme_mode", AppCompatDelegate.MODE_NIGHT_NO);
         renderChecks(currentMode);
 
         binding.themeRowSystem.setOnClickListener(v -> pick(AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM));
