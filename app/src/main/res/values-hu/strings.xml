@@ -27,20 +27,20 @@
     <string name="main_status_connected">Csatlakozva</string>
     <string name="main_status_disconnecting">Lecsatlakozás…</string>
     <string name="main_desc_connect">csatlakozás-leválasztás</string>
-    <string name="main_desc_logo">NetBird logó</string>
+    <string name="main_desc_logo">Musubi logó</string>
     <string name="main_desc_copy">Másolás a vágólapra</string>
     <string name="main_copied">Másolva</string>
 
     <string name="fragment_firstinstall_continue">Folytatás</string>
-    <string name="firstinstall_setup_description">Koppintson a Folytatás gombra a NetBird Cloudhoz, vagy válassza a „Saját üzemeltetésű” lehetőséget a saját szerveréhez</string>
-    <string name="fragment_firstinstall_desc_logo">NetBird logó</string>
+    <string name="firstinstall_setup_description">Koppintson a Folytatás gombra a Musubi Meshhoz, vagy válassza a „Saját üzemeltetésű” lehetőséget a saját szerveréhez</string>
+    <string name="fragment_firstinstall_desc_logo">Musubi logó</string>
     <string name="fragment_firstinstall_androidtv_beta">Az Android TV támogatása jelenleg béta állapotú. Egyes funkciók nem feltétlenül működnek az elvárt módon.</string>
 
 
     <string name="about_version">Verzió:&#160;</string>
     <string name="about_license"><u>Licencszerződés</u></string>
     <string name="about_privacy_poliy"><u>Adatvédelmi irányelvek</u></string>
-    <string name="about_rights">© 2026 NetBird. Minden jog fenntartva.</string>
+    <string name="about_rights">© 2026 Futago Dev - Musubi. Minden jog fenntartva.</string>
 
     <string name="zero_peers_no_machines">Úgy tűnik, nincsenek olyan gépek, amelyekhez csatlakozhatna…</string>
     <string name="zero_peers_btn_learn_why">Tudja meg, miért</string>
@@ -66,8 +66,8 @@
     <string name="peer_detail_refresh">Frissítés</string>
     <string name="peer_detail_copy">Másolás</string>
     <string name="peer_detail_copied">Vágólapra másolva</string>
-    <string name="peer_detail_netbird_ip">NetBird IP</string>
-    <string name="peer_detail_netbird_ipv6">NetBird IPv6</string>
+    <string name="peer_detail_netbird_ip">Musubi IP</string>
+    <string name="peer_detail_netbird_ipv6">Musubi IPv6</string>
     <string name="peer_detail_connection">Kapcsolat</string>
     <string name="peer_detail_connection_relayed">Relayed</string>
     <string name="peer_detail_relay_address">Relay</string>
@@ -127,9 +127,9 @@
     <string name="advanced_disable_server_routes">Szerver útvonalak letiltása</string>
     <string name="advanced_disable_server_routes_desc">Megakadályozza, hogy ez az eszköz routerként működjön a felügyeleti szolgáltatástól kapott szerver útvonalakhoz</string>
     <string name="advanced_disable_dns">DNS letiltása</string>
-    <string name="advanced_disable_dns_desc">Letiltja a NetBird DNS-konfigurációját ezen az eszközön</string>
+    <string name="advanced_disable_dns_desc">Letiltja a Musubi DNS-konfigurációját ezen az eszközön</string>
     <string name="advanced_disable_firewall">Tűzfal letiltása</string>
-    <string name="advanced_disable_firewall_desc">Letiltja a NetBird tűzfalát</string>
+    <string name="advanced_disable_firewall_desc">Letiltja a Musubi tűzfalát</string>
     <string name="advanced_disable_ipv6">IPv6 letiltása</string>
     <string name="advanced_disable_ipv6_desc">Letiltja az IPv6 overlay címzést a tunnel interfészen</string>
     <string name="advanced_allow_ssh">SSH engedélyezése</string>
@@ -140,11 +140,11 @@
     <string name="advanced_block_inbound_desc">Blokkol minden bejövő kapcsolatot ehhez az eszközhöz és az irányított hálózatokhoz. Ez felülírja a felügyeleti szolgáltatástól kapott házirendeket</string>
 
 
-    <string name="desc_logo">NetBird logó</string>
+    <string name="desc_logo">Musubi logó</string>
     <string name="desc_exclamation_mark">felkiáltójel</string>
     <string name="desc_peers_empty">üres doboz</string>
 
-    <string name="dialog_always_on_desc"><![CDATA[Van egy VPN-alkalmazása, amelynél be van kapcsolva a "Mindig bekapcsolt VPN". A NetBird alkalmazás engedélyezéséhez először nyissa meg a <b>Hálózat és internet beállításokat</b> → <b>Speciális</b> → ellenőrizze a <b>fogaskerék ikont</b> az itt felsorolt összes alkalmazásnál. Kapcsolja ki a "Mindig bekapcsolva" opciót azoknál az alkalmazásoknál, amelyek nem a NetBird.]]></string>
+    <string name="dialog_always_on_desc"><![CDATA[Van egy VPN-alkalmazása, amelynél be van kapcsolva a "Mindig bekapcsolt VPN". A Musubi alkalmazás engedélyezéséhez először nyissa meg a <b>Hálózat és internet beállításokat</b> → <b>Speciális</b> → ellenőrizze a <b>fogaskerék ikont</b> az itt felsorolt összes alkalmazásnál. Kapcsolja ki a "Mindig bekapcsolva" opciót azoknál az alkalmazásoknál, amelyek nem a Musubi.]]></string>
 
     <string name="theme_picker_selected">Kiválasztva</string>
     <string name="theme_picker_announce">%1$s téma kiválasztva</string>
@@ -173,7 +173,7 @@
     <string name="profiles_dialog_name_label">Profilnév</string>
     <string name="profiles_dialog_name_help">Adjon profiljának egy könnyen azonosítható nevet.</string>
     <string name="profiles_dialog_server_label">Felügyeleti szerver</string>
-    <string name="profiles_dialog_server_help">NetBird Cloud vagy saját kiszolgáló.</string>
+    <string name="profiles_dialog_server_help">Musubi Mesh vagy saját kiszolgáló.</string>
     <string name="profiles_dialog_server_cloud">Felhő</string>
     <string name="profiles_dialog_server_self_hosted">Saját üzemeltetésű</string>
     <string name="profiles_dialog_url_invalid">Adjon meg egy érvényes URL-t, pl. https://netbird.selfhosted.com:443</string>
@@ -259,7 +259,7 @@
     <string name="ssh_session_duplicate">Munkamenet megkettőzése</string>
     <string name="ssh_session_edit">Munkamenet szerkesztése</string>
     <string name="ssh_session_edit_gone">Ez a munkamenet már nincs nyitva</string>
-    <string name="ssh_netbird_not_running">A NetBird nem fut</string>
+    <string name="ssh_netbird_not_running">A Musubi nem fut</string>
     <string name="ssh_status_connecting">Csatlakozás: %1$s …</string>
     <string name="ssh_status_session_closed">A munkamenet lezárult</string>
     <string name="ssh_status_session_closed_reason">A munkamenet lezárult: %1$s</string>
@@ -311,5 +311,5 @@
     <string name="mdm_managed_setting">Ezt a beállítást a szervezete kezeli, ezért nem módosítható.</string>
     <string name="mdm_managed_setting_keys">Ezt a beállítást a szervezete kezeli, ezért nem módosítható. (%s)</string>
     <string name="mdm_routes_managed">A hálózati útvonalakat a szervezete kezeli</string>
-    <string name="mdm_policy_applied">A NetBird beállításait az informatikai szabályzat frissítette.</string>
+    <string name="mdm_policy_applied">A Musubi beállításait az informatikai szabályzat frissítette.</string>
 </resources>

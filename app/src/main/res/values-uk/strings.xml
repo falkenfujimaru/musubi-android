@@ -28,20 +28,20 @@
     <string name="main_status_disconnecting">Відключення…</string>
     <string name="main_status_login_required">Потрібна авторизація</string>
     <string name="main_desc_connect">підключити-відключити</string>
-    <string name="main_desc_logo">Логотип NetBird</string>
+    <string name="main_desc_logo">Логотип Musubi</string>
     <string name="main_desc_copy">Скопіювати в буфер обміну</string>
     <string name="main_copied">Скопійовано</string>
 
     <string name="fragment_firstinstall_continue">Продовжити</string>
     <string name="fragment_firstinstall_continue_anyway">Все одно продовжити</string>
-    <string name="firstinstall_setup_description">Натисніть "Продовжити" для NetBird Cloud або виберіть "Self-hosted" для власного сервера</string>
-    <string name="fragment_firstinstall_desc_logo">Логотип NetBird</string>
+    <string name="firstinstall_setup_description">Натисніть "Продовжити" для Musubi Mesh або виберіть "Self-hosted" для власного сервера</string>
+    <string name="fragment_firstinstall_desc_logo">Логотип Musubi</string>
     <string name="fragment_firstinstall_androidtv_beta">Підтримка Android TV наразі перебуває у фазі бета-тестування. Деякі функції можуть працювати некоректно.</string>
 
     <string name="about_version">Версія:&#160;</string>
     <string name="about_license"><u>Ліцензійна угода</u></string>
     <string name="about_privacy_poliy"><u>Політика конфіденційності</u></string>
-    <string name="about_rights">© 2026 NetBird. Усі права захищені</string>
+    <string name="about_rights">© 2026 Futago Dev - Musubi. Усі права захищені</string>
 
     <string name="zero_peers_no_machines">Схоже, немає пристроїв, до яких можна підключитися…</string>
     <string name="zero_peers_btn_learn_why">Дізнатися чому</string>
@@ -85,7 +85,7 @@
     <string name="ssh_session_duplicate">Дублювати сесію</string>
     <string name="ssh_session_edit">Редагувати сесію</string>
     <string name="ssh_session_edit_gone">Ця сесія більше не відкрита</string>
-    <string name="ssh_netbird_not_running">NetBird не запущено</string>
+    <string name="ssh_netbird_not_running">Musubi не запущено</string>
     <string name="ssh_status_connecting">Підключення до %1$s …</string>
     <string name="ssh_status_session_closed">Сесію закрито</string>
     <string name="ssh_status_session_closed_reason">Сесію закрито: %1$s</string>
@@ -126,8 +126,8 @@
     <string name="peer_detail_refresh">Оновити</string>
     <string name="peer_detail_copy">Скопіювати</string>
     <string name="peer_detail_copied">Скопійовано в буфер обміну</string>
-    <string name="peer_detail_netbird_ip">NetBird IP</string>
-    <string name="peer_detail_netbird_ipv6">NetBird IPv6</string>
+    <string name="peer_detail_netbird_ip">Musubi IP</string>
+    <string name="peer_detail_netbird_ipv6">Musubi IPv6</string>
     <string name="peer_detail_connection">З\'єднання</string>
     <string name="peer_detail_connection_relayed">Relayed</string>
     <string name="peer_detail_relay_address">Релей</string>
@@ -188,9 +188,9 @@
     <string name="advanced_disable_server_routes">Вимкнути серверні маршрути</string>
     <string name="advanced_disable_server_routes_desc">Запобігає використанню цього пристрою як маршрутизатора для серверних маршрутів, отриманих від служби управління</string>
     <string name="advanced_disable_dns">Вимкнути DNS</string>
-    <string name="advanced_disable_dns_desc">Вимикає налаштування DNS NetBird на цьому пристрої</string>
+    <string name="advanced_disable_dns_desc">Вимикає налаштування DNS Musubi на цьому пристрої</string>
     <string name="advanced_disable_firewall">Вимкнути брандмауер</string>
-    <string name="advanced_disable_firewall_desc">Вимикає брандмауер NetBird</string>
+    <string name="advanced_disable_firewall_desc">Вимикає брандмауер Musubi</string>
     <string name="advanced_disable_ipv6">Вимкнути IPv6</string>
     <string name="advanced_disable_ipv6_desc">Вимикає оверлейне адресування IPv6 на інтерфейсі тунелю</string>
     <string name="advanced_allow_ssh">Увімкнути SSH</string>
@@ -200,11 +200,11 @@
     <string name="advanced_block_inbound">Блокувати вхідні з\'єднання</string>
     <string name="advanced_block_inbound_desc">Блокує всі вхідні з\'єднання до цього пристрою та маршрутизованих мереж. Перевизначає будь-які політики, отримані від служби управління</string>
 
-    <string name="desc_logo">Логотип NetBird</string>
+    <string name="desc_logo">Логотип Musubi</string>
     <string name="desc_exclamation_mark">знак оклику</string>
     <string name="desc_peers_empty">порожня коробка</string>
 
-    <string name="dialog_always_on_desc"><![CDATA[У вас увімкнено функцію "Завжди активний VPN" для іншого додатка. Щоб увімкнути NetBird, спочатку перейдіть у <b>Налаштування мережі та Інтернету</b> → <b>Розширені</b> → натисніть на <b>значок шестірні</b> для всіх додатків у списку та вимкніть "Завжди активний VPN" для всіх додатків, окрім NetBird.]]></string>
+    <string name="dialog_always_on_desc"><![CDATA[У вас увімкнено функцію "Завжди активний VPN" для іншого додатка. Щоб увімкнути Musubi, спочатку перейдіть у <b>Налаштування мережі та Інтернету</b> → <b>Розширені</b> → натисніть на <b>значок шестірні</b> для всіх додатків у списку та вимкніть "Завжди активний VPN" для всіх додатків, окрім Musubi.]]></string>
 
     <string name="theme_picker_selected">Вибрано</string>
     <string name="theme_picker_announce">Вибрано тему %1$s</string>
@@ -233,7 +233,7 @@
     <string name="profiles_dialog_name_label">Назва профілю</string>
     <string name="profiles_dialog_name_help">Задайте зрозумілу назву для вашого профілю.</string>
     <string name="profiles_dialog_server_label">Сервер управління</string>
-    <string name="profiles_dialog_server_help">Використовуйте NetBird Cloud або власний сервер.</string>
+    <string name="profiles_dialog_server_help">Використовуйте Musubi Mesh або власний сервер.</string>
     <string name="profiles_dialog_server_cloud">Хмара</string>
     <string name="profiles_dialog_server_self_hosted">Self-hosted</string>
     <string name="profiles_dialog_url_invalid">Будь ласка, введіть коректну URL-адресу, наприклад: https://netbird.selfhosted.com:443</string>
@@ -314,5 +314,5 @@
     <string name="mdm_managed_setting">Це налаштування керується вашою організацією і не може бути змінене.</string>
     <string name="mdm_managed_setting_keys">Це налаштування керується вашою організацією і не може бути змінене. (%s)</string>
     <string name="mdm_routes_managed">Мережеві маршрути керуються вашою організацією</string>
-    <string name="mdm_policy_applied">Конфігурацію NetBird оновлено відповідно до політики вашої організації.</string>
+    <string name="mdm_policy_applied">Конфігурацію Musubi оновлено відповідно до політики вашої організації.</string>
 </resources>

@@ -397,7 +397,7 @@ public class HomeFragment extends Fragment implements StateListener, RouteChange
         }
         ClipboardManager clipboard = (ClipboardManager) ctx.getSystemService(Context.CLIPBOARD_SERVICE);
         if (clipboard == null) return;
-        clipboard.setPrimaryClip(ClipData.newPlainText("NetBird", text));
+        clipboard.setPrimaryClip(ClipData.newPlainText("Musubi", text));
         Toast.makeText(ctx, R.string.main_copied, Toast.LENGTH_SHORT).show();
     }
 

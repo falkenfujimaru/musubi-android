@@ -152,7 +152,7 @@ public class SshSession {
             // Reachable only if a client went missing between the manager's check
             // and here, so it reads like the engine errors beside it: untranslated,
             // since those come from the Go layer with no resources to draw on.
-            setState(State.ERROR, "NetBird is not running");
+            setState(State.ERROR, "Musubi is not running");
             return;
         }
         new Thread(() -> {
